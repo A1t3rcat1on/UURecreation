@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "uurecreation",
+  "version": "${version}",
+  "name": "Unstable Universe Recreation",
+  "description": "Tools for recreating and managing Unstable Universe map build packs.",
+  "authors": ["A1t3rcat1on"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.a1t3rcat1on.uurecreation.UURecreation"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
