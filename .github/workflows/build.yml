@@ -29,5 +29,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: UURecreation-1.21.11
-          path: build/libs/*-all.jar
-          if-no-files-found: warn
+          path: build/libs/uurecreation-0.1.0-alpha.jar
+          if-no-files-found: error
